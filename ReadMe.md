@@ -1,7 +1,5 @@
 ![retro halloween pixel art banner — hey, i'm rahul, voice ai, telephony, backend](./assets/haunted-voice-banner.svg)
 
-# hey, i'm rahul
-
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
 i help companies get voice ai into production — turning manual calling and conversational workflows into reliable ai-powered experiences. that means building voice agents, connecting them to phone networks and business systems, evaluating how they perform on real calls, and making the infrastructure fast, scalable, and cost-efficient.
@@ -14,7 +12,7 @@ i also enjoy working directly with developers and engineering teams — understa
 
 if you're building something in voice ai or real-time communication, [let's connect](https://www.linkedin.com/in/rahul-prasad-aiml/).
 
----
+![pixel gothic divider](./assets/haunted-divider.svg)
 
 ### 🦇 what i work on
 
@@ -24,7 +22,9 @@ if you're building something in voice ai or real-time communication, [let's conn
 - **performance & cost:** reducing end-to-end response latency and infrastructure spend with prompt caching, token/context optimization, efficient streaming, and provider optimization.
 - **backend & reliability:** building async python services, apis, webhooks, event-driven workflows, retries, failover, and safe production rollouts.
 
-### voice ai & conversational systems
+![pixel gothic divider](./assets/haunted-divider.svg)
+
+### ✦ voice ai & conversational systems
 
 | area | technologies & concepts |
 | --- | --- |
@@ -37,7 +37,9 @@ if you're building something in voice ai or real-time communication, [let's conn
 
 *also exploring:* speech-to-speech models and end-to-end conversational voice ai.
 
-### telephony & real-time communication
+![pixel gothic divider](./assets/haunted-divider.svg)
+
+### ☾ telephony & real-time communication
 
 the plumbing that lets voice agents answer, place, route, and transfer real phone calls.
 
@@ -51,7 +53,9 @@ the plumbing that lets voice agents answer, place, route, and transfer real phon
 
 *also getting into:* messaging infrastructure, sms, rcs, and building workflows that connect messaging with voice ai.
 
-### backend engineering & distributed systems
+![pixel gothic divider](./assets/haunted-divider.svg)
+
+### ✦ backend engineering & distributed systems
 
 | area | technologies & concepts |
 | --- | --- |
@@ -64,8 +68,8 @@ the plumbing that lets voice agents answer, place, route, and transfer real phon
 | reliability | retries, idempotency, graceful failures, phased rollouts |
 | observability | datadog, grafana, logs, metrics, distributed tracing |
 
----
+![pixel gothic divider](./assets/haunted-divider.svg)
 
-### find me elsewhere
+### 🦇 find me elsewhere
 
 [linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)
