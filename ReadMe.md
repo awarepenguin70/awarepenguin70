@@ -1,6 +1,6 @@
-<!-- add the existing "sup" image here after confirming its repository path -->
+![retro halloween pixel art banner — hey, i'm rahul, voice ai, telephony, backend](./assets/haunted-voice-banner.svg)
 
-# hey, i'm rahul 👋
+# hey, i'm rahul
 
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
@@ -16,7 +16,7 @@ if you're building something in voice ai or real-time communication, [let's conn
 
 ---
 
-### what i work on
+### 🦇 what i work on
 
 - **voice ai & agents:** building real-time conversational agents with stt, streaming llm inference, tts, vad, turn detection, barge-in, and tool calling.
 - **telephony & calling:** connecting voice agents to the pstn through sip trunks, handling inbound/outbound calls, routing, transfers, bridging, and call lifecycle events with twilio, livekit, and retell ai.
