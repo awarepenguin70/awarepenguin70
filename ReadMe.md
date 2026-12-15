@@ -40,10 +40,6 @@ the plumbing that lets voice agents answer, place, route, and transfer real phon
 | area | technologies & concepts |
 | --- | --- |
 | phone networks & connectivity | pstn, voip, sip trunking, did numbers, inbound/outbound calling |
-| sip signaling | sip, sdp, invite/ack/bye, refer, call setup and teardown |
-| real-time media | webrtc, rtp, srtp, rtcp, media streaming |
-| audio quality | g.711, opus, jitter, packet loss, buffering, latency |
-| network traversal | ice, stun, turn, nat traversal |
 | call routing & control | call routing, forwarding, bridging, cold/warm transfers, dtmf, ivr |
 | integrations & events | call webhooks, status callbacks, media streams, call state management |
 | production operations | call quality monitoring, error handling, retries, failover, concurrency |
