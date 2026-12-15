@@ -24,7 +24,8 @@ if you're building something in voice ai or real-time communication, let's conne
 
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
-### ✦ voice ai & conversational systems
+<details>
+<summary><strong>✦ voice ai & conversational systems</strong> · click to expand</summary>
 
 | area | technologies & concepts |
 | --- | --- |
@@ -37,9 +38,12 @@ if you're building something in voice ai or real-time communication, let's conne
 
 *also exploring:* speech-to-speech models and end-to-end conversational voice ai.
 
+</details>
+
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
-### ☾ telephony & real-time communication
+<details>
+<summary><strong>☾ telephony & real-time communication</strong> · click to expand</summary>
 
 | area | technologies & concepts |
 | --- | --- |
@@ -51,9 +55,12 @@ if you're building something in voice ai or real-time communication, let's conne
 
 *also getting into:* messaging infrastructure, sms, rcs, and building workflows that connect messaging with voice ai.
 
+</details>
+
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
-### ✦ backend engineering & distributed systems
+<details>
+<summary><strong>✦ backend engineering & distributed systems</strong> · click to expand</summary>
 
 | area | technologies & concepts |
 | --- | --- |
@@ -65,6 +72,8 @@ if you're building something in voice ai or real-time communication, let's conne
 | **infrastructure** | aws, docker, kubernetes |
 | **reliability** | retries, idempotency, graceful failures, phased rollouts |
 | **observability** | datadog, grafana, logs, metrics, distributed tracing |
+
+</details>
 
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
