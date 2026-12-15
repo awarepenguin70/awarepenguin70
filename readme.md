@@ -10,7 +10,7 @@ i come from a backend engineering background, primarily working with **python**,
 
 i also enjoy working directly with developers and engineering teams — understanding what they're trying to build, **talking through architecture, prototyping integrations, and debugging production issues**. i love a good technical conversation as much as writing the code behind it. **building alongside the people using the product** is the kind of engineering i find most rewarding.
 
-if you're building something in voice ai or real-time communication, [let's connect](https://www.linkedin.com/in/rahul-prasad-aiml/).
+if you're building something in voice ai or real-time communication, let's connect ([linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)).
 
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
