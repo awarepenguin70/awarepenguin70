@@ -1,4 +1,5 @@
-![retro halloween pixel art banner — hey, i'm rahul, voice ai, telephony, backend](./assets/haunted-voice-banner.svg)
+ 
+![retro halloween pixel art banner — hey, i'm rahul, voice ai, telephony, backend](https://github.com/user-attachments/assets/eb0b2596-373e-478d-aaeb-d46cced19f27)
 
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
