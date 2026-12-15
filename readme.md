@@ -40,8 +40,6 @@ if you're building something in voice ai or real-time communication, let's conne
 
 </details>
 
-![pixel gothic divider](./assets/haunted-divider.svg)
-
 <details>
 <summary><strong>☾ telephony & real-time communication</strong> · click to expand</summary>
 
@@ -56,8 +54,6 @@ if you're building something in voice ai or real-time communication, let's conne
 *also getting into:* messaging infrastructure, sms, rcs, and building workflows that connect messaging with voice ai.
 
 </details>
-
-![pixel gothic divider](./assets/haunted-divider.svg)
 
 <details>
 <summary><strong>✦ backend engineering & distributed systems</strong> · click to expand</summary>
@@ -74,8 +70,6 @@ if you're building something in voice ai or real-time communication, let's conne
 | **observability** | datadog, grafana, logs, metrics, distributed tracing |
 
 </details>
-
-![pixel gothic divider](./assets/haunted-divider.svg)
 
 ### 🦇 find me elsewhere
 
