@@ -41,8 +41,6 @@ if you're building something in voice ai or real-time communication, [let's conn
 
 ### ☾ telephony & real-time communication
 
-the plumbing that lets voice agents answer, place, route, and transfer real phone calls.
-
 | area | technologies & concepts |
 | --- | --- |
 | **phone networks & connectivity** | pstn, voip, sip trunking, did numbers, inbound/outbound calling |
