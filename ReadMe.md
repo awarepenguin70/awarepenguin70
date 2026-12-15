@@ -49,7 +49,7 @@ the plumbing that lets voice agents answer, place, route, and transfer real phon
 | production operations | call quality monitoring, error handling, retries, failover, concurrency |
 | platforms i've worked with | twilio, livekit, retell ai |
 
-*areas i continue exploring:* session border controllers (sbcs), media gateways, carrier interconnects, and deeper sip interoperability.
+*also getting into:* messaging infrastructure, sms, rcs, and building workflows that connect messaging with voice ai.
 
 ### backend engineering & distributed systems
 
