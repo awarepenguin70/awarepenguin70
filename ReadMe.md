@@ -1,62 +1,68 @@
-<!-- add your existing "sup" banner here once its path is confirmed -->
-<!-- <p align="center"><img src="./assets/sup.png" alt="sup" width="100%" /></p> -->
+<!-- add the existing "sup" image here after confirming its repository path -->
 
 # hey, i'm rahul 👋
 
-backend engineer working at the intersection of **voice ai, telephony, and real-time systems**.
+i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
-i help build, scale, evaluate, and optimize production voice ai systems — from speech recognition and llm inference to speech synthesis, turn-taking, and the telephony infrastructure connecting it all.
+i help companies get voice ai into production — turning manual calling and conversational workflows into reliable ai-powered experiences. that means building voice agents, connecting them to phone networks and business systems, evaluating how they perform on real calls, and making the infrastructure fast, scalable, and cost-efficient.
 
-i started out in backend engineering. **python** is my primary language, and i like building reliable, low-latency services that hold up under real-world traffic.
+i work across the stack, from **stt, llm inference, tts, vad, and turn detection** to **sip telephony, real-time media transport, call routing, and production monitoring**.
+
+i come from a backend engineering background, primarily working with **python**, and enjoy building dependable, low-latency services.
 
 ---
 
 ### what i work on
 
-- **voice infrastructure:** real-time audio pipelines, streaming inference, endpointing, interruptions, and call quality.
-- **telephony:** sip-based integrations, inbound and outbound calling, call routing, and twilio/livekit infrastructure.
-- **evaluation & observability:** voice and llm evals, conversation quality, tracing, regression testing, and production monitoring.
-- **reliability & efficiency:** latency reduction, context and token optimization, tts provider migrations, and voice infrastructure cost optimization.
-- **backend systems:** asynchronous python services, event-driven architectures, safe rollouts, and resilient integrations.
+- **voice ai & agents:** building real-time conversational agents with stt, streaming llm inference, tts, vad, turn detection, barge-in, and tool calling.
+- **telephony & calling:** connecting voice agents to the pstn through sip trunks, handling inbound/outbound calls, routing, transfers, bridging, and call lifecycle events with twilio, livekit, and retell ai.
+- **evals & observability:** measuring voice and llm quality through automated evals, regression tests, call traces, latency metrics, and production monitoring with datadog and grafana.
+- **performance & cost:** reducing end-to-end response latency and infrastructure spend with prompt caching, token/context optimization, efficient streaming, and provider optimization.
+- **backend & reliability:** building async python services, apis, webhooks, event-driven workflows, retries, failover, and safe production rollouts.
 
 ### voice ai & conversational systems
 
-| area | where i focus |
+| area | technologies & concepts |
 | --- | --- |
-| speech & audio | stt, tts, audio streaming, speech latency, voice activity detection |
-| conversation flow | turn detection, endpointing, barge-in, interruptions, conversation state |
-| inference & agents | streaming llm inference, tool calling, prompt caching, context management |
-| frameworks & platforms | livekit agents, retell ai, twilio |
+| speech pipeline | stt, tts, vad, streaming audio, low-latency inference |
+| conversation dynamics | turn detection, endpointing, interruption handling, barge-in |
+| llm & agent orchestration | streaming inference, tool/function calling, prompt caching, context management, conversation state |
+| voice platforms | livekit agents, retell ai |
 | evaluation | voice evals, llm evals, conversation quality, regression testing |
-| observability | tracing, call monitoring, latency and inference metrics |
+| observability | datadog, grafana, tracing, call monitoring, inference latency, error rates |
 
-*also exploring:* pipecat, alternative speech providers, and more ways to measure real-world conversational quality.
+*also exploring:* pipecat, alternative speech providers, and new approaches to voice agent evaluation.
 
 ### telephony & real-time communication
 
-| area | concepts & systems |
-| --- | --- |
-| telephony | sip, voip, pstn, sip trunking, dids |
-| media & transport | webrtc, rtp, srtp, codecs, jitter, packet loss |
-| call flows | inbound/outbound calls, call routing, transfers, bridging |
-| signaling & control | sip signaling, dtmf, ivr, call lifecycle |
-| production operations | call quality monitoring, failure handling, latency, reliability |
-| hands-on stack | twilio, livekit, retell ai |
+the plumbing that lets voice agents answer, place, route, and transfer real phone calls.
 
-*interested in going deeper on:* media gateways, session border controllers, and carrier-level routing.
+| area | technologies & concepts |
+| --- | --- |
+| phone networks & connectivity | pstn, voip, sip trunking, did numbers, inbound/outbound calling |
+| sip signaling | sip, sdp, invite/ack/bye, refer, call setup and teardown |
+| real-time media | webrtc, rtp, srtp, rtcp, media streaming |
+| audio quality | g.711, opus, jitter, packet loss, buffering, latency |
+| network traversal | ice, stun, turn, nat traversal |
+| call routing & control | call routing, forwarding, bridging, cold/warm transfers, dtmf, ivr |
+| integrations & events | call webhooks, status callbacks, media streams, call state management |
+| production operations | call quality monitoring, error handling, retries, failover, concurrency |
+| platforms i've worked with | twilio, livekit, retell ai |
+
+*areas i continue exploring:* session border controllers (sbcs), media gateways, carrier interconnects, and deeper sip interoperability.
 
 ### backend engineering & distributed systems
 
-| area | tools & principles |
+| area | technologies & concepts |
 | --- | --- |
 | languages | python, go |
 | async & concurrency | asyncio, concurrent tasks, backpressure |
-| interfaces | rest apis, websockets, webhooks, grpc |
+| services & communication | rest apis, websockets, webhooks, grpc |
 | architecture | microservices, event-driven systems, distributed services |
 | data & messaging | postgresql, mysql, redis, snowflake |
 | infrastructure | aws, docker, kubernetes |
-| reliability | retries, idempotency, graceful failure, phased rollouts |
-| observability | logs, metrics, tracing, production monitoring |
+| reliability | retries, idempotency, graceful failures, phased rollouts |
+| observability | datadog, grafana, logs, metrics, distributed tracing |
 
 ---
 
