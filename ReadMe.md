@@ -10,7 +10,9 @@ i work across the stack, from **stt, llm inference, tts, vad, and turn detection
 
 i come from a backend engineering background, primarily working with **python**, and enjoy building dependable, low-latency services.
 
-i also love the customer-facing side of engineering — getting on calls, understanding what teams want to build with voice ai, and helping turn those ideas into working products. i enjoy explaining technical ideas clearly and collaborating directly with customers, so i'm also open to **forward deployed engineer (fde)** roles alongside **voice ai, telephony, and backend engineering** roles.
+i also enjoy working directly with developers and engineering teams — understanding what they're trying to build, talking through architecture, prototyping integrations, and debugging the tricky issues that show up when voice ai goes live. i love a good technical conversation as much as writing the code behind it. **building alongside the people using the product** is the kind of engineering i find most rewarding.
+
+if you're building something in voice ai or real-time communication, [let's connect](https://www.linkedin.com/in/rahul-prasad-aiml/).
 
 ---
 
