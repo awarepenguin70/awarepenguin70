@@ -1,7 +1,5 @@
 ![retro halloween pixel art banner — hey, i'm rahul, voice ai, telephony, backend](https://github.com/user-attachments/assets/eb0b2596-373e-478d-aaeb-d46cced19f27)
 
-![purple highlights: voice ai, sip telephony, voice evals, python and backend](./assets/purple-skill-ribbon.svg)
-
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
 i help companies **get voice ai into production** — turning manual calling and conversational workflows into **reliable ai-powered experiences**. that means **building voice agents**, connecting them to **phone networks and business systems**, running **real-call evaluations**, and making the infrastructure **fast, scalable, and cost-efficient**.
