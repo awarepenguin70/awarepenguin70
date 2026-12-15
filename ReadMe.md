@@ -6,7 +6,7 @@ i'm a backend engineer focused on **voice ai, telephony, and real-time communica
 
 i help companies get voice ai into production — turning manual calling and conversational workflows into reliable ai-powered experiences. that means building voice agents, connecting them to phone networks and business systems, evaluating how they perform on real calls, and making the infrastructure fast, scalable, and cost-efficient.
 
-i work across the stack, from **stt, llm inference, tts, vad, and turn detection** to **sip telephony, real-time media transport, call routing, and production monitoring**.
+i work across the stack, from **stt, llm inference, tts, vad, and turn detection** to **sip telephony and voice ai evals**.
 
 i come from a backend engineering background, primarily working with **python**, and enjoy building dependable, low-latency services.
 
