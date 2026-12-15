@@ -31,7 +31,7 @@ i come from a backend engineering background, primarily working with **python**,
 | evaluation | voice evals, llm evals, conversation quality, regression testing |
 | observability | datadog, grafana, tracing, call monitoring, inference latency, error rates |
 
-*also exploring:* pipecat, alternative speech providers, and new approaches to voice agent evaluation.
+*also exploring:* speech-to-speech models and end-to-end conversational voice ai.
 
 ### telephony & real-time communication
 
