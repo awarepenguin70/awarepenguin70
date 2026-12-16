@@ -1,4 +1,4 @@
-<a href="https://awarepenguin70.github.io/"><picture><source media="(max-width: 600px)" srcset="./assets/portfolio-profile-mobile.svg"><img src="./assets/portfolio-profile.svg" alt="hey, i'm rahul. software engineer, voice ai, telephony. i help teams bring voice ai into production, build real-time agents and telephony infrastructure, run voice evaluations and ship reliable integrations alongside customers and developers. currently at sense; previously at singtel. visit my website." width="100%"></picture></a>
+<a href="https://awarepenguin70.github.io/"><picture><source media="(max-width: 600px)" srcset="./assets/portfolio-intro-mobile.svg"><img src="./assets/portfolio-intro.svg" alt="hey, i'm rahul. software engineer, voice ai, telephony. i help teams bring voice ai into production, build real-time agents and telephony infrastructure, run voice evaluations and ship reliable integrations alongside customers and developers. currently at sense; previously at singtel." width="100%"></picture></a>
 
 <div align="center">
 <a href="https://awarepenguin70.github.io/work/"><img src="./assets/nav-work.svg" alt="my work" width="120"></a>
