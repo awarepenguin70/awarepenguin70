@@ -2,6 +2,8 @@
 
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
+🌐 **[check out my website →](https://awarepenguin70.github.io/)**
+
 i help companies **get voice ai into production** — turning manual calling and conversational workflows into **reliable ai-powered experiences**. that means **building voice agents**, connecting them to **phone networks and business systems**, running **real-call evaluations**, and making the infrastructure **fast, scalable, and cost-efficient**.
 
 i work across the stack, from **stt, llm inference, tts, vad, and turn detection** to **sip telephony and voice ai evals**.
@@ -10,7 +12,7 @@ i come from a backend engineering background, primarily working with **python**,
 
 i also enjoy working directly with developers and engineering teams — understanding what they're trying to build, **talking through architecture, prototyping integrations, and debugging production issues**. i love a good technical conversation as much as writing the code behind it. **building alongside the people using the product** is the kind of engineering i find most rewarding.
 
-if you're building something in voice ai or real-time communication, let's connect ([linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)).
+if you're building something in voice ai or real-time communication, let's connect ([website](https://awarepenguin70.github.io/) · [linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)).
 
 ![pixel gothic divider](./assets/haunted-divider.svg)
 
@@ -73,4 +75,4 @@ if you're building something in voice ai or real-time communication, let's conne
 
 ### 🦇 find me elsewhere
 
-[linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)
+[website](https://awarepenguin70.github.io/) · [linkedin](https://www.linkedin.com/in/rahul-prasad-aiml/) · [x](https://x.com/awarepenguin70) · [medium](https://medium.com/@rahul004prasad)
