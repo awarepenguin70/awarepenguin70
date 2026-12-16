@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="535" viewBox="0 0 1200 535" role="img" aria-labelledby="title desc">
+<title id="title">three worlds. one obsession.</title>
+<desc id="desc">voice ai, telephony, voice evals, and backend engineering skills.</desc>
+<rect width="1200" height="535" fill="#080808"/>
+<rect x=".5" y=".5" width="1199" height="534" fill="none" stroke="#292929"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="48" y="64" font-size="41" font-weight="500" letter-spacing="-1.4" fill="#f7f7f7">three worlds. <tspan fill="#aaa">one obsession.</tspan></text>
+<path d="M48 91H1152M48 417H1152M416 91V417M784 91V417" fill="none" stroke="#292929"/>
+<g transform="translate(48 0)">
+<text x="22" y="128" font-size="19" fill="#aaa">01 / voice ai</text>
+<g transform="translate(38 143)" fill="none" stroke="#b7b7b7" stroke-width="1.3"><path d="M0 43h30l9-10 10 21 11-42 11 65 12-55 11 25 9-4 12 10 11-22 9 33 10-56 10 74 11-57 11 32 11-24 11 18 10-7 12 16 10-32 10 23 10-15 10 9h28" stroke-width="1.8"/><path d="M0 67h280M0 19h280" opacity=".18"/></g>
+<text x="22" y="269" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">make it</text>
+<text x="22" y="309" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">sound human.</text>
+<text x="22" y="347" font-size="21" fill="#bbb"><tspan x="22" dy="0">streaming stt/tts, llm inference,</tspan><tspan x="22" dy="26">vad, turn detection, barge-in,</tspan><tspan x="22" dy="26">and tool calling.</tspan></text></g>
+<g transform="translate(416 0)">
+<text x="22" y="128" font-size="19" fill="#aaa">02 / telephony</text>
+<g transform="translate(38 143)" fill="none" stroke="#b7b7b7" stroke-width="1.3"><circle cx="140" cy="43" r="10"/><circle cx="140" cy="43" r="22" opacity=".8"/><circle cx="140" cy="43" r="35" opacity=".6"/><circle cx="140" cy="43" r="49" opacity=".35"/><circle cx="140" cy="43" r="62" opacity=".2"/><path d="M0 43h280M140 0v86" opacity=".18"/><circle cx="140" cy="43" r="3" fill="#ccc" stroke="none"/></g>
+<text x="22" y="269" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">connect</text>
+<text x="22" y="309" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">every call.</text>
+<text x="22" y="347" font-size="21" fill="#bbb"><tspan x="22" dy="0">sip trunking, pstn, voip,</tspan><tspan x="22" dy="26">webrtc, rtp, twilio,</tspan><tspan x="22" dy="26">and livekit.</tspan></text></g>
+<g transform="translate(784 0)">
+<text x="22" y="128" font-size="19" fill="#aaa">03 / voice evals</text>
+<g transform="translate(38 143)" fill="none" stroke="#b7b7b7" stroke-width="1.3"><rect x="23" y="13" width="66" height="62" rx="1"/><rect x="107" y="13" width="66" height="62" rx="1"/><rect x="191" y="13" width="66" height="62" rx="1"/><path d="M36 42l8 8 17-19M120 42l8 8 17-19M204 42l8 8 17-19M36 61h35M120 61h35M204 61h35" stroke-width="1.8"/></g>
+<text x="22" y="269" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">test it.</text>
+<text x="22" y="309" font-size="39" font-weight="500" letter-spacing="-1.3" fill="#f7f7f7">trust it.</text>
+<text x="22" y="347" font-size="21" fill="#bbb"><tspan x="22" dy="0">arize integrations, llm-as-a-judge,</tspan><tspan x="22" dy="26">call simulations, regression</tspan><tspan x="22" dy="26">testing, conversation quality.</tspan></text></g>
+<text x="48" y="454" font-size="25" font-weight="500" fill="#eee">beyond the conversation.</text>
+<text x="48" y="486" font-size="21" fill="#aaa">python, go, async services, distributed systems, latency &amp; cost optimization,</text>
+<text x="48" y="512" font-size="21" fill="#aaa">enterprise integrations, and production ownership.</text>
+</g></svg>

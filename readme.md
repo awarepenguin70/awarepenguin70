@@ -8,14 +8,7 @@ currently building at **sense** · previously at **singtel**.
 
 ---
 
-## three worlds. one obsession.
-
-| voice ai | telephony | voice evals |
-| :--- | :--- | :--- |
-| **make it sound human.** | **connect every call.** | **test it. trust it.** |
-| streaming stt/tts, llm inference, vad, turn detection, barge-in, tool calling | sip trunking, pstn, voip, webrtc, rtp, twilio, livekit | arize integrations, llm-as-a-judge, call simulations, regression testing, conversation quality |
-
-**beyond the conversation** — python, go, async services, distributed systems, latency & cost optimization, enterprise integrations, and production ownership.
+[![three worlds. one obsession. voice ai: streaming stt/tts, llm inference, vad, turn detection, barge-in, tool calling. telephony: sip trunking, pstn, voip, webrtc, rtp, twilio, livekit. voice evals: arize integrations, llm-as-a-judge, call simulations, regression testing, conversation quality. beyond the conversation: python, go, async services, distributed systems, latency and cost optimization, enterprise integrations, production ownership.](./assets/portfolio-disciplines.svg)](https://awarepenguin70.github.io/work/)
 
 [my work ↗](https://awarepenguin70.github.io/work/) · [experience ↗](https://awarepenguin70.github.io/experience/) · [toolbox ↗](https://awarepenguin70.github.io/toolbox/)
 
