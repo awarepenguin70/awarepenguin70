@@ -2,7 +2,6 @@
 
 i'm a backend engineer focused on **voice ai, telephony, and real-time communication**.
 
-🌐 **[check out my website →](https://awarepenguin70.github.io/)**
 
 i help companies **get voice ai into production** — turning manual calling and conversational workflows into **reliable ai-powered experiences**. that means **building voice agents**, connecting them to **phone networks and business systems**, running **real-call evaluations**, and making the infrastructure **fast, scalable, and cost-efficient**.
 
